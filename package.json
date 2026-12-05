@@ -86,7 +86,7 @@
     "node": ">=22"
   },
   "devDependencies": {
-    "@babel/code-frame": "^8.0.6",
+    "@babel/code-frame": "^8.1.5",
     "@eslint/js": "^10.0.1",
     "@types/jest": "^30.0.0",
     "@types/node": "^26.6.11",
