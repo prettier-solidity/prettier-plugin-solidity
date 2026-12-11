@@ -110,7 +110,7 @@
     "knip": "^6.53.0",
     "playwright": "^1.65.2",
     "prettier": "^3.10.2",
-    "solc": "^0.8.39",
+    "solc": "^0.9.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
     "typescript-eslint": "^8.75.0"
   },
