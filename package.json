@@ -108,7 +108,7 @@
     "jest-snapshot-serializer-raw": "^2.0.0",
     "jest-watch-typeahead": "^3.0.1",
     "knip": "^6.55.0",
-    "playwright": "^1.65.2",
+    "playwright": "^1.66.0",
     "prettier": "^3.10.2",
     "solc": "^0.9.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
