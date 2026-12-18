@@ -1,3 +1,5 @@
+pragma solidity 0.8.39;
+
 contract ModifierDefinitions {
   modifier noParams() {}
   modifier oneParam(uint a) {}
