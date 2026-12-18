@@ -6,7 +6,7 @@ import { TerminalNode } from './TerminalNode.ts';
 import { ParametersDeclaration } from './ParametersDeclaration.ts';
 import { Parameters } from './Parameters.ts';
 import { ModifierAttributes } from './ModifierAttributes.ts';
-import { FunctionBody } from './FunctionBody.ts';
+import { ModifierBody } from './ModifierBody.ts';
 
 import type * as ast from '@nomicfoundation/slang/ast';
 import type { Doc } from 'prettier';
@@ -21,7 +21,7 @@ export class ModifierDefinition extends SlangNode {
 
   attributes: ModifierAttributes;
 
-  body: FunctionBody['variant'];
+  body: ModifierBody['variant'];
 
   constructor(ast: ast.ModifierDefinition, collected: CollectedMetadata) {
     super(ast, collected);
@@ -31,7 +31,7 @@ export class ModifierDefinition extends SlangNode {
       this.parameters = new ParametersDeclaration(ast.parameters, collected);
     }
     this.attributes = new ModifierAttributes(ast.attributes, collected);
-    this.body = extractVariant(new FunctionBody(ast.body, collected));
+    this.body = extractVariant(new ModifierBody(ast.body, collected));
 
     if (!this.parameters) {
       // `attributes` embraces the comments before it, so this is right after

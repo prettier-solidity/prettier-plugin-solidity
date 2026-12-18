@@ -698,6 +698,8 @@ exports[`ModifierAttributes.sol format 1`] = `
 parsers: ["slang"]
                                                       printWidth: 80 (default) |
 =====================================input======================================
+pragma solidity 0.8.39;
+
 contract C {
     modifier a() /* first */ virtual /* last */ { _; }
 
@@ -712,6 +714,8 @@ contract C {
 }
 
 =====================================output=====================================
+pragma solidity 0.8.39;
+
 contract C {
     modifier a() /* first */ virtual /* last */ {
         _;

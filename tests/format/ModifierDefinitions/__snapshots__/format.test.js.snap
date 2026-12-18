@@ -5,6 +5,8 @@ exports[`ModifierDefinitions.sol format 1`] = `
 parsers: ["slang"]
                                                       printWidth: 80 (default) |
 =====================================input======================================
+pragma solidity 0.8.39;
+
 contract ModifierDefinitions {
   modifier noParams() {}
   modifier oneParam(uint a) {}
@@ -15,6 +17,8 @@ contract ModifierDefinitions {
 }
 
 =====================================output=====================================
+pragma solidity 0.8.39;
+
 contract ModifierDefinitions {
     modifier noParams() {}
     modifier oneParam(uint a) {}

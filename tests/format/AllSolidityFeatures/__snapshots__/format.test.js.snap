@@ -5,6 +5,8 @@ exports[`AllSolidityFeatures.sol format 1`] = `
 parsers: ["slang"]
                                                       printWidth: 80 (default) |
 =====================================input======================================
+pragma solidity 0.8.39;
+
 // Examples taken from the Solidity documentation online.
 pragma experimental ABIEncoderV2;
 
@@ -365,6 +367,8 @@ using {  add   , sub as -   } for Fixed18   global  ;
 using {    add as   +  , sub   } for   Fixed18 global  ;
 
 =====================================output=====================================
+pragma solidity 0.8.39;
+
 // Examples taken from the Solidity documentation online.
 pragma experimental ABIEncoderV2;
 

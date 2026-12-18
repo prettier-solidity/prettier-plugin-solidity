@@ -1,3 +1,5 @@
+pragma solidity 0.8.39;
+
 // Examples taken from the Solidity documentation online.
 pragma experimental ABIEncoderV2;
 

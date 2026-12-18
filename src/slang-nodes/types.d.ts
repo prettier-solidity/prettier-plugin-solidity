@@ -96,6 +96,7 @@ import type { MappingValue } from './MappingValue.ts';
 import type { MemberAccessExpression } from './MemberAccessExpression.ts';
 import type { ModifierAttribute } from './ModifierAttribute.ts';
 import type { ModifierAttributes } from './ModifierAttributes.ts';
+import type { ModifierBody } from './ModifierBody.ts';
 import type { ModifierDefinition } from './ModifierDefinition.ts';
 import type { ModifierInvocation } from './ModifierInvocation.ts';
 import type { MultiLineComment } from './MultiLineComment.ts';
@@ -412,6 +413,7 @@ export type StrictAstNode =
   | TypeName
   | FunctionTypeAttribute
   | MappingKeyType
+  | ModifierBody
   | ElementaryType
   | Statement
   | TupleMember
