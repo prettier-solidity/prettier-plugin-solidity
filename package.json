@@ -112,7 +112,7 @@
     "prettier": "^3.10.3",
     "solc": "^0.9.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.76.0"
+    "typescript-eslint": "^8.77.0"
   },
   "dependencies": {
     "@nomicfoundation/slang": "1.3.12",
