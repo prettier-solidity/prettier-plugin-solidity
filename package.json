@@ -107,7 +107,7 @@
     "jest-snapshot-serializer-ansi": "^3.0.2",
     "jest-snapshot-serializer-raw": "^3.0.3",
     "jest-watch-typeahead": "^3.0.1",
-    "knip": "^6.57.0",
+    "knip": "^6.58.0",
     "playwright": "^1.66.1",
     "prettier": "^3.10.3",
     "solc": "^0.9.0",
